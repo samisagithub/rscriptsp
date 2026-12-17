@@ -1,1 +1,11 @@
-{"reports":{},"cleared":{},"blocked":{},"stopped_keys":{},"names":{}}
+{
+  "reports": {},
+  "cleared": {
+    "samemodeoiop67729": 1797470056
+  },
+  "blocked": {
+    "samemodeoiop67729": false
+  },
+  "stopped_keys": {},
+  "names": {}
+}
