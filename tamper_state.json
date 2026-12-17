@@ -1,1 +1,8 @@
-{"reports":{"samemodeoiop67729":{"placeId":"109736442463702","reason":"Stopped-key ledger missing (deleted/tampered).","timestamp":1797468283,"userId":"9976800666","displayName":"notSam30"}},"cleared":[],"blocked":[],"stopped_keys":[]}
+{
+  "reports": {},
+  "cleared": {
+    "samemodeoiop67729": 1797468339
+  },
+  "blocked": {},
+  "stopped_keys": {}
+}
